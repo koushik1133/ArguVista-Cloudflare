@@ -1,0 +1,14 @@
+name = "cf_ai_arguvista"
+main = "src/worker.js"
+compatibility_date = "2025-11-17"
+
+dev = { port = 3000 }
+
+[ai]
+binding = "AI"
+remote = true  # removes that warning you saw
+
+[[kv_namespaces]]
+binding = "arguvista_kv"
+id = "d54b2a3631444bcd8be46868ffffc58f"
+preview_id = "dev-kv-id"
